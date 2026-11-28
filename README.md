@@ -14,7 +14,16 @@
 
 <br />
 
-<img src="docs/screenshots/login.png" alt="Solo Levelers — Hunter Login Terminal" width="760" />
+<table>
+  <tr>
+    <td align="center"><strong>Command Center</strong></td>
+    <td align="center"><strong>Daily Logs &amp; Analytics</strong></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/dashboard.png" alt="Solo Levelers — Command Center Dashboard" width="100%" /></td>
+    <td><img src="docs/screenshots/stats.png" alt="Solo Levelers — Daily Logs & Analytics" width="100%" /></td>
+  </tr>
+</table>
 
 </div>
 
