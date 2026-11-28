@@ -4,13 +4,17 @@
 
 **A gamified life tracker with RPG mechanics, built with React, TypeScript, Vite, and Firebase.**
 
-Turn daily habits and one-off tasks into quests, earn XP to level up and climb infinite Hunter ranks, unlock your Shadow Army, and compete on the global leaderboard.
+**[🌐 Live Demo (Beta): solo-levelers.web.app](https://solo-levelers.web.app)**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-solo--levelers.web.app-7B2FFF?style=for-the-badge&logo=firebase&logoColor=white)](https://solo-levelers.web.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo%20(Beta)-solo--levelers.web.app-7B2FFF?style=for-the-badge&logo=firebase&logoColor=white)](https://solo-levelers.web.app)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
 [![Firebase](https://img.shields.io/badge/Firebase-Firestore%20%26%20Auth-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
+
+<br />
+
+<img src="docs/screenshots/login.png" alt="Solo Levelers — Hunter Login Terminal" width="760" />
 
 </div>
 
@@ -25,7 +29,7 @@ Turn daily habits and one-off tasks into quests, earn XP to level up and climb i
 - **Shadow Army Showcase**: Unlock iconic shadows (`Igris`, `Tank`, `Iron`, `Tusk`, `Beru`, `Greed`, `Bellion`, `Kaisel`) as you hit milestone levels.
 - **Unlockable Aura Themes**: Personalize the UI with 10 level-gated color themes plus an exclusive `Shadow` theme.
 - **Daily Logs & Analytics**: Record daily Mood (`1–10`), Energy (`1–10`), and reflection notes; visualize 7-day completion bars, category distribution, and 14-day XP trends via `Recharts`.
-- **Global Leaderboard & Hunter Identity**: Real-time rankings with top-3 podium, profanity-filtered Hunter Names, compressed avatar uploads, and Google, Apple, or Guest (anonymous) sign-in.
+- **Global Leaderboard & Hunter Identity**: Real-time rankings with top-3 podium, profanity-filtered Hunter Names, compressed avatar uploads, and Google Sign-In via Firebase Auth.
 - **PWA Support**: Installable Progressive Web App with offline Firestore persistence (`vite-plugin-pwa`).
 
 ---
@@ -43,7 +47,7 @@ Turn daily habits and one-off tasks into quests, earn XP to level up and climb i
 ### Rank Progression & Shadow Milestones
 
 | Level Range | Hunter Rank | Shadow Unlocked |
-| :---: | :--- | :--- |
+| :--- | :--- | :--- |
 | `LV 1 – 10` | E-Rank Novice | `Igris` (LV 10) |
 | `LV 11 – 20` | D-Rank Tracker | `Tank` (LV 20) |
 | `LV 21 – 30` | C-Rank Hunter | `Iron` (LV 30) |
@@ -79,7 +83,7 @@ Turn daily habits and one-off tasks into quests, earn XP to level up and climb i
 ### Prerequisites
 
 - **Node.js** (v18+ recommended) and **npm**
-- A **Firebase** project with **Authentication** (Google / Apple / Anonymous) and **Cloud Firestore** enabled
+- A **Firebase** project with **Authentication** (Google Sign-In) and **Cloud Firestore** enabled
 
 ### Local Development
 
@@ -122,9 +126,18 @@ Turn daily habits and one-off tasks into quests, earn XP to level up and climb i
 
 ---
 
+## 🛠️ Bugs I Fixed
+
+- **Live Streak Computation**: Habit streaks previously stayed at `0` because they were never calculated from logs. Added memoized consecutive-day streak computation from `dailyLogs` in `GameContext`.
+- **Optimistic Rollback Race Conditions**: Failed Firestore writes in `toggleHabitCompletion` and profile updates used stale closures that could overwrite concurrent changes. Scoped rollbacks to only the targeted quest/field via functional state updates.
+- **Exclusive Theme Lockout**: `ThemePickerModal` did not recognize the exclusive `shadow` theme ID, causing users who equipped it to be locked behind the modal. Added `shadow` to valid theme checks and synced theme/shadow unlocks with `profile.level`.
+- **Debounced Drag-Reordering**: `framer-motion` drag-reordering previously fired a Firestore `writeBatch` on every swap frame. Debounced `reorderHabitsDB` by `350ms` while keeping UI updates instantaneous.
+- **Analytics & Log Retention Consistency**: Fixed the 14-day XP trend tooltip showing `completed` instead of `+XP`, stopped hiding daily logs with default `5/10` Mood & Energy values, and aligned `logActivity` retention to 60 days.
+
+---
+
 ## ⚠️ Known Issues
 
 - **Client-side midnight penalties**: Missed-habit XP penalties are evaluated when the app is opened on a new day rather than via a scheduled server-side Cloud Function.
-- **Guest session persistence**: Anonymous guest accounts are tied to local browser/IndexedDB state and cannot be recovered if browser data is cleared.
 - **Client-trusted XP updates**: Firestore Security Rules validate level-to-XP math and bound single-transaction XP gains, but XP mutations are still initiated from the client rather than a backend Cloud Function.
 - **Debounced drag-reorder persistence**: Reordering quests uses a 350ms debounced Firestore batch write; closing the browser immediately after dropping a quest may not persist the new order.
