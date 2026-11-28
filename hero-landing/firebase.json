@@ -1,0 +1,18 @@
+{
+  "hosting": {
+    "site": "sololevelers-start",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "*.py",
+      "*.mp4",
+      "main1/**",
+      "main 2/**",
+      "main1_4k/**",
+      "main 2_4k/**",
+      "scratch/**",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

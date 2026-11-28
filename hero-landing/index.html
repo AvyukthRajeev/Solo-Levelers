@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5.0">
+    <meta name="theme-color" content="#050510">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="format-detection" content="telephone=no">
+    <title>Solo Levelers — Awaken Your Potential</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css?v=18">
+</head>
+<body>
+    <!-- Background System FX -->
+    <div class="bg-grid"></div>
+    <div class="bg-glow"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <a href="#hero" class="nav-brand">
+            <svg width="34" height="34" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g filter="drop-shadow(0 0 8px rgba(0,229,255,0.6))">
+                    <path d="M45 25H25V50H40V75H20" stroke="url(#nav-grad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M55 25V75H80" stroke="url(#nav-grad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M50 15L60 30L50 45" stroke="#00E5FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+                </g>
+                <defs>
+                    <linearGradient id="nav-grad" x1="20" y1="25" x2="80" y2="75" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#7B2FFF" />
+                        <stop offset="1" stop-color="#00E5FF" />
+                    </linearGradient>
+                </defs>
+            </svg>
+            <span class="brand-title">SOLO LEVELERS</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#system">SYSTEM</a>
+            <a href="#ranks">RANKS</a>
+            <a href="#philosophy">WHY IT WORKS</a>
+            <a href="#shadows">SHADOWS</a>
+            <a href="#leaderboard">LEADERBOARD</a>
+            <a href="#awakening-section" class="nav-highlight">AWAKENING</a>
+        </nav>
+
+        <a href="https://solo-levelers.web.app" class="nav-cta btn-glow">
+            ENTER TERMINAL
+        </a>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="hero-section">
+        <div class="hero-container">
+            <!-- System Notification Popup -->
+            <div class="system-alert-badge">
+                <span class="pulse-dot"></span>
+                <span class="badge-text">[ SYSTEM ALERT: CANDIDATE HAS BEEN AWAKENED ]</span>
+            </div>
+
+            <h1 class="hero-title">
+                TURN YOUR HABITS INTO AN <br>
+                <span class="text-gradient">S-RANK EMPIRE</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                The ultimate gamified self-improvement terminal. Conquer daily quests, allocate stat points, extract shadow soldiers, and ascend from E-Rank Novice to Monarch.
+            </p>
+
+            <div class="hero-actions">
+                <a href="https://solo-levelers.web.app" class="btn-primary-glow">
+                    <span>ENTER THE SYSTEM</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#awakening-section" class="btn-secondary-glow">
+                    <span>EXPERIENCE AWAKENING</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+                </a>
+            </div>
+
+            <!-- Value / Trust Micro-Banner -->
+            <div class="hero-trust-row">
+                <span class="trust-item"><span class="trust-dot">⚡</span> 100% Free Access</span>
+                <span class="trust-item"><span class="trust-dot">⚔️</span> Zero Ads or Paywalls</span>
+                <span class="trust-item"><span class="trust-dot">📱</span> Installable Offline WebApp</span>
+            </div>
+
+            <!-- Interactive Hunter Card Preview -->
+            <div class="hero-terminal-card panel-glow">
+                <div class="terminal-card-header">
+                    <div class="hunter-avatar-wrap">
+                        <div class="avatar-hexagon" title="Hunter Profile Picture">
+                            <svg class="avatar-mannequin-svg" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="pfp-holo-grad" x1="26" y1="8" x2="26" y2="50" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#00E5FF" stop-opacity="0.32" />
+                                        <stop offset="0.6" stop-color="#7B2FFF" stop-opacity="0.22" />
+                                        <stop offset="1" stop-color="#050510" stop-opacity="0.55" />
+                                    </linearGradient>
+                                    <linearGradient id="pfp-stroke-grad" x1="12" y1="8" x2="40" y2="48" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#00E5FF" />
+                                        <stop offset="1" stop-color="#7B2FFF" />
+                                    </linearGradient>
+                                </defs>
+                                <!-- Torso & Shoulders -->
+                                <path d="M11 48C11 39 17 34 26 34C35 34 41 39 41 48V50H11V48Z" fill="url(#pfp-holo-grad)" stroke="url(#pfp-stroke-grad)" stroke-width="1.5" stroke-linejoin="round" />
+                                <!-- Mannequin Neck -->
+                                <path d="M23 28V34H29V28" fill="url(#pfp-holo-grad)" stroke="url(#pfp-stroke-grad)" stroke-width="1.2" />
+                                <!-- Mannequin Head (Faceted silhouette) -->
+                                <path d="M26 8C20.5 8 18 12.5 18 18.5C18 24 21 27.5 26 28C31 27.5 34 24 34 18.5C34 12.5 31.5 8 26 8Z" fill="url(#pfp-holo-grad)" stroke="url(#pfp-stroke-grad)" stroke-width="1.5" stroke-linejoin="round" />
+                                <!-- Glowing Hunter Visor / Eye aperture -->
+                                <path d="M21 18H31" stroke="#00E5FF" stroke-width="1.8" stroke-linecap="round" />
+                                <!-- Mannequin Chest Contour Line -->
+                                <path d="M19 41L26 44L33 41" stroke="#00E5FF" stroke-width="1" stroke-linecap="round" opacity="0.65" />
+                                <line x1="26" y1="34" x2="26" y2="48" stroke="#00E5FF" stroke-width="1" stroke-dasharray="2 2" opacity="0.4" />
+                            </svg>
+                        </div>
+                        <div class="hunter-meta">
+                            <div class="hunter-name">SUNG JIN-WOO</div>
+                            <div class="hunter-rank-badge rank-s">S-RANK MASTER</div>
+                        </div>
+                    </div>
+                    <div class="terminal-level-box">
+                        <span class="lvl-label">LEVEL</span>
+                        <span class="lvl-val" id="demo-lvl">54</span>
+                    </div>
+                </div>
+
+                <div class="xp-bar-section">
+                    <div class="xp-labels">
+                        <span>XP PROGRESSION</span>
+                        <span class="xp-numbers" id="demo-xp-text">5,420 / 5,500 XP (98%)</span>
+                    </div>
+                    <div class="xp-track">
+                        <div class="xp-fill" id="demo-xp-bar" style="width: 98%;"></div>
+                    </div>
+                </div>
+
+                <!-- 5 Attributes Grid -->
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <span class="stat-name">DISCIPLINE</span>
+                        <span class="stat-num text-cyan">48 <small>+12</small></span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-name">CONSISTENCY</span>
+                        <span class="stat-num text-purple">65 <small>+15</small></span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-name">FOCUS</span>
+                        <span class="stat-num text-cyan">52 <small>+10</small></span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-name">WELLNESS</span>
+                        <span class="stat-num text-gold">44 <small>+8</small></span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-name">PRODUCTIVITY</span>
+                        <span class="stat-num text-green">70 <small>+20</small></span>
+                    </div>
+                </div>
+
+                <!-- Today's Quests Sample with Interactive Element -->
+                <div class="quests-preview">
+                    <div class="quest-row completed">
+                        <span class="quest-check">✓</span>
+                        <span class="quest-tag extreme">EXTREME</span>
+                        <span class="quest-title">100 Push-ups, 100 Sit-ups, 10km Run</span>
+                        <span class="quest-xp">+20 XP</span>
+                    </div>
+                    <div class="quest-row completed">
+                        <span class="quest-check">✓</span>
+                        <span class="quest-tag hard">HARD</span>
+                        <span class="quest-title">2 Hours Deep Focus Code & Architecture</span>
+                        <span class="quest-xp">+15 XP</span>
+                    </div>
+                    <!-- Clickable Interactive Demo Quest -->
+                    <div class="quest-row interactive-quest" id="interactive-quest" title="Click to test quest completion!">
+                        <span class="quest-check pending" id="demo-check">○</span>
+                        <span class="quest-tag normal">NORMAL</span>
+                        <span class="quest-title" id="demo-title">Hydration & Cold Shower Protocol</span>
+                        <span class="quest-xp" id="demo-xp">+10 XP</span>
+                        <span class="click-hint-badge" id="demo-hint">CLICK TO COMPLETE</span>
+                    </div>
+                </div>
+
+                <!-- Interactive Level-Up Celebration Banner -->
+                <div class="level-up-toast hidden" id="level-up-toast">
+                    <div class="toast-inner">
+                        <div class="toast-badge">LEVEL 55 ACHIEVED</div>
+                        <div class="toast-title">⚡ QUEST COMPLETE (+10 XP) • +3 STAT POINTS UNLOCKED</div>
+                        <p class="toast-desc">Experience this real-time progression with your own daily habits.</p>
+                        <a href="https://solo-levelers.web.app" class="toast-btn">
+                            <span>ENTER THE SYSTEM</span>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. THE SYSTEM RULES SECTION (4 SYMMETRIC PILLARS) -->
+    <section id="system" class="section">
+        <div class="section-container">
+            <div class="section-badge">CORE MECHANICS</div>
+            <h2 class="section-title">THE SYSTEM RULES</h2>
+            <p class="section-subtitle">Mathematical accountability with real stakes. Your daily execution is tracked, measured, and rewarded.</p>
+
+            <div class="cards-grid four-col">
+                <!-- Card 1 -->
+                <div class="feature-card panel-glow">
+                    <div class="card-icon cyan-glow">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <h3 class="card-title">TIERED QUEST XP</h3>
+                    <p class="card-text">Every habit has an importance tier that dictates its XP payout:</p>
+                    <ul class="feature-list">
+                        <li><span class="tier-pill normal">NORMAL</span> +10 XP for standard foundation habits</li>
+                        <li><span class="tier-pill hard">HARD</span> +15 XP for challenging push sessions</li>
+                        <li><span class="tier-pill extreme">EXTREME</span> +20 XP for milestone breakthroughs</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="feature-card panel-glow">
+                    <div class="card-icon red-glow">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    </div>
+                    <h3 class="card-title">MIDNIGHT PENALTIES</h3>
+                    <p class="card-text">Recurring habits demand absolute consistency. Miss them, and the System enforces consequence:</p>
+                    <ul class="feature-list">
+                        <li><strong class="text-red">Automatic Midnight Check:</strong> Resets every 24 hours.</li>
+                        <li><strong class="text-red">XP Loss:</strong> Missed habits forfeit XP based on difficulty.</li>
+                        <li><strong class="text-cyan">One-Time Tasks:</strong> Expire at midnight without penalty.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="feature-card panel-glow">
+                    <div class="card-icon gold-glow">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <h3 class="card-title">STAT ALLOCATION</h3>
+                    <p class="card-text">Level up every 100 XP. Each level unlocks unspent stat points to customize your build:</p>
+                    <ul class="feature-list">
+                        <li><strong>Discipline:</strong> Willpower against procrastination.</li>
+                        <li><strong>Consistency:</strong> Streak resistance and daily resilience.</li>
+                        <li><strong>Focus:</strong> Deep work and mental stamina.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="feature-card panel-glow">
+                    <div class="card-icon purple-glow">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.912 5.885h6.188l-5.007 3.638 1.912 5.885-5.005-3.638-5.005 3.638 1.912-5.885-5.007-3.638h6.188z"/></svg>
+                    </div>
+                    <h3 class="card-title">SHADOW EXTRACTION</h3>
+                    <p class="card-text">Maintain your streaks to extract and command iconic shadow companions:</p>
+                    <ul class="feature-list">
+                        <li><strong class="text-purple">Streak Milestones:</strong> Conquered habits yield shadows.</li>
+                        <li><strong class="text-purple">Command Ranks:</strong> From Knight to Grand Marshal.</li>
+                        <li><strong class="text-cyan">Permanent Trophy:</strong> Displays on your public Hunter profile.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. RANKS PROGRESSION (FLAWLESS 8-RANK SYMMETRIC LADDER) -->
+    <section id="ranks" class="section">
+        <div class="section-container">
+            <div class="section-badge">ASCENSION LADDER</div>
+            <h2 class="section-title">INFINITE HUNTER RANKS</h2>
+            <p class="section-subtitle">Every 10 levels triggers a breakthrough rank evolution. There is no ceiling—only higher realms.</p>
+
+            <div class="rank-ladder-grid">
+                <!-- Row 1: The Initial Ascent (4 Cards) -->
+                <div class="rank-tier-card rank-e">
+                    <span class="rank-badge">E-RANK</span>
+                    <h4>NOVICE</h4>
+                    <span class="rank-level">LEVEL 1 – 9</span>
+                    <p>The beginning of awakening. First daily habits forged.</p>
+                </div>
+                <div class="rank-tier-card rank-d">
+                    <span class="rank-badge">D-RANK</span>
+                    <h4>TRACKER</h4>
+                    <span class="rank-level">LEVEL 10 – 19</span>
+                    <p>Consistency takes root. Routine solidified into muscle memory.</p>
+                </div>
+                <div class="rank-tier-card rank-c">
+                    <span class="rank-badge">C-RANK</span>
+                    <h4>HUNTER</h4>
+                    <span class="rank-level">LEVEL 20 – 29</span>
+                    <p>Noticeable transformation. Procrastination resistance spikes.</p>
+                </div>
+                <div class="rank-tier-card rank-b">
+                    <span class="rank-badge">B-RANK</span>
+                    <h4>WARRIOR</h4>
+                    <span class="rank-level">LEVEL 30 – 39</span>
+                    <p>Formidable stamina. Core habits become second nature.</p>
+                </div>
+
+                <!-- Row 2: The Master Realm (4 Cards) -->
+                <div class="rank-tier-card rank-a">
+                    <span class="rank-badge">A-RANK</span>
+                    <h4>ELITE</h4>
+                    <span class="rank-level">LEVEL 40 – 49</span>
+                    <p>In the top 5% of disciplined practitioners. Deep focus state mastered.</p>
+                </div>
+                <div class="rank-tier-card rank-s highlight">
+                    <span class="rank-badge">S-RANK</span>
+                    <h4>MASTER</h4>
+                    <span class="rank-level">LEVEL 50 – 59</span>
+                    <p>Nation-level discipline. Shadow extraction protocol activates.</p>
+                </div>
+                <div class="rank-tier-card rank-ss">
+                    <span class="rank-badge">SS-RANK</span>
+                    <h4>PHANTOM</h4>
+                    <span class="rank-level">LEVEL 60 – 69</span>
+                    <p>Living embodiment of mastery. An unshakeable mental fortress.</p>
+                </div>
+                <div class="rank-tier-card rank-monarch monarch-highlight">
+                    <span class="rank-badge">MONARCH</span>
+                    <h4>SOVEREIGN</h4>
+                    <span class="rank-level">LEVEL 70+ ∞</span>
+                    <p>Beyond human limit. Unlimited infinite prestige and shadow domain.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. BEHAVIORAL PSYCHOLOGY (THE AUTONOMY FORK) -->
+    <section id="philosophy" class="section">
+        <div class="section-container">
+            <div class="section-badge">BEHAVIORAL PERSUASION</div>
+            <h2 class="section-title">THE CHOICE: TWO PATHS</h2>
+            <p class="section-subtitle">Why standard habit trackers fail after 4 days—and how the System uses behavioral game loops to make discipline inevitable.</p>
+
+            <div class="comparison-grid">
+                <!-- Path A: The Default Cycle -->
+                <div class="comparison-card panel-civilian">
+                    <div class="comp-header">
+                        <span class="comp-icon red">✕</span>
+                        <div>
+                            <span class="comp-tag civilian">THE DEFAULT CYCLE</span>
+                            <h3 class="comp-title">The Unawakened Civilian</h3>
+                        </div>
+                    </div>
+                    <ul class="comp-list">
+                        <li>
+                            <span class="cross">✕</span>
+                            <div>
+                                <strong>Relying on Fleeting Motivation</strong>
+                                <p>Motivation vanishes when tired or stressed, creating endless cycles of starting over.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="cross">✕</span>
+                            <div>
+                                <strong>Zero Consequences for Quitting</strong>
+                                <p>Breaking promises in secret costs nothing today, but silently compounds into regret.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="cross">✕</span>
+                            <div>
+                                <strong>Boring Static Checklists</strong>
+                                <p>Generic to-do apps trigger no neurochemical reward and get uninstalled within 72 hours.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="cross">✕</span>
+                            <div>
+                                <strong>Invisible Identity Shift</strong>
+                                <p>You feel like you're grinding chores with zero tangible proof or status of evolution.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Path B: The System Protocol -->
+                <div class="comparison-card panel-hunter">
+                    <div class="comp-header">
+                        <span class="comp-icon cyan">✓</span>
+                        <div>
+                            <span class="comp-tag hunter">THE SYSTEM PROTOCOL</span>
+                            <h3 class="comp-title">The Awakened Hunter</h3>
+                        </div>
+                    </div>
+                    <ul class="comp-list">
+                        <li>
+                            <span class="check">✓</span>
+                            <div>
+                                <strong>Instant Dopamine Feedback Loops</strong>
+                                <p>Every conquered quest awards real-time visual XP, immediately triggering reward circuits.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            <div>
+                                <strong>Loss Aversion at Midnight</strong>
+                                <p>The 24h reset penalizes neglect. Protecting your XP harnesses loss aversion for consistency.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            <div>
+                                <strong>5 RPG Attribute Allocation Points</strong>
+                                <p>Customize your build with earned points: Discipline, Focus, Consistency, and Productivity.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            <div>
+                                <strong>Permanent Shadow Army Companions</strong>
+                                <p>Unlock Igris, Beru, and Bellion to permanently stand guard on your Hunter profile.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Autonomy Box -->
+            <div class="philosophy-cta-box panel-glow">
+                <div class="cta-inner">
+                    <h3>WILL YOU REMAIN A CIVILIAN OR AWAKEN AS A HUNTER?</h3>
+                    <p>No paywalls. No credit cards. No forced subscriptions. Just raw self-determination.</p>
+                    <a href="https://solo-levelers.web.app" class="btn-primary-glow">
+                        <span>ENTER THE SYSTEM — 100% FREE</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SHADOW EXTRACTION -->
+    <section id="shadows" class="section">
+        <div class="section-container">
+            <div class="section-badge">ARMY OF THE MONARCH</div>
+            <h2 class="section-title">SHADOW EXTRACTION</h2>
+            <p class="section-subtitle">Maintain your streaks and complete legendary challenges to extract iconic shadow companions.</p>
+
+            <div class="shadows-grid">
+                <div class="shadow-card panel-glow">
+                    <div class="shadow-header">
+                        <span class="shadow-icon">⚔️</span>
+                        <div>
+                            <h4 class="shadow-name">IGRIS</h4>
+                            <span class="shadow-rank text-red">BLOOD-RED COMMANDER</span>
+                        </div>
+                    </div>
+                    <p class="shadow-desc">The loyal sword of discipline. Unlocked after 25 consecutive days of zero missed habits.</p>
+                </div>
+
+                <div class="shadow-card panel-glow">
+                    <div class="shadow-header">
+                        <span class="shadow-icon">👑</span>
+                        <div>
+                            <h4 class="shadow-name">BERU</h4>
+                            <span class="shadow-rank text-purple">ANT KING</span>
+                        </div>
+                    </div>
+                    <p class="shadow-desc">Apex predatory speed and unmatched focus. Unlocked upon reaching S-Rank Master tier.</p>
+                </div>
+
+                <div class="shadow-card panel-glow">
+                    <div class="shadow-header">
+                        <span class="shadow-icon">🛡️</span>
+                        <div>
+                            <h4 class="shadow-name">IRON</h4>
+                            <span class="shadow-rank text-cyan">SHIELD TITAN</span>
+                        </div>
+                    </div>
+                    <p class="shadow-desc">Unbreakable defensive wall. Unlocked by completing 50 Extreme-tier fitness quests.</p>
+                </div>
+
+                <div class="shadow-card panel-glow">
+                    <div class="shadow-header">
+                        <span class="shadow-icon">⚡</span>
+                        <div>
+                            <h4 class="shadow-name">BELLION</h4>
+                            <span class="shadow-rank text-gold">GRAND MARSHAL</span>
+                        </div>
+                    </div>
+                    <p class="shadow-desc">The highest commander of the Shadow Army. Reserved exclusively for Monarch tier hunters.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. GLOBAL LEADERBOARD PREVIEW -->
+    <section id="leaderboard" class="section">
+        <div class="section-container">
+            <div class="section-badge">REAL-TIME RANKINGS</div>
+            <h2 class="section-title">WORLD HUNTER LEADERBOARD</h2>
+            <p class="section-subtitle">Compete with registered hunters worldwide. Rise to the top of the global prestige board.</p>
+
+            <div class="leaderboard-podium-preview panel-glow">
+                <!-- Top Meta & Filter Bar -->
+                <div class="lb-top-bar">
+                    <div class="lb-live-indicator">
+                        <span class="pulse-dot"></span>
+                        <span class="lb-live-text">REAL-TIME HUNTER SYNC • FIREBASE LIVE</span>
+                    </div>
+                    <div class="lb-tabs">
+                        <span class="lb-tab active">GLOBAL RANKINGS • ALL-TIME XP</span>
+                    </div>
+                </div>
+
+                <!-- 3D Stepped Podium Row -->
+                <div class="podium-row">
+                    <!-- Rank 2 (Silver) -->
+                    <div class="podium-pillar rank-2">
+                        <div class="pillar-crown silver">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="#C0C0C0" stroke="#C0C0C0" stroke-width="1.5">
+                                <path d="M2 4l3 12h14l3-12-5 6-5-6-5 6-5-6z" />
+                            </svg>
+                            <span class="crown-rank-tag">#2</span>
+                        </div>
+                        <div class="podium-avatar silver-ring">
+                            <svg class="avatar-mannequin-svg" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="silver-grad" x1="26" y1="8" x2="26" y2="48" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#00E5FF" stop-opacity="0.3" />
+                                        <stop offset="1" stop-color="#050510" stop-opacity="0.5" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M11 48C11 39 17 34 26 34C35 34 41 39 41 48V50H11V48Z" fill="url(#silver-grad)" stroke="#00E5FF" stroke-width="1.5" stroke-linejoin="round" />
+                                <path d="M23 28V34H29V28" fill="url(#silver-grad)" stroke="#00E5FF" stroke-width="1.2" />
+                                <path d="M26 8C20.5 8 18 12.5 18 18.5C18 24 21 27.5 26 28C31 27.5 34 24 34 18.5C34 12.5 31.5 8 26 8Z" fill="url(#silver-grad)" stroke="#00E5FF" stroke-width="1.5" stroke-linejoin="round" />
+                                <path d="M21 18H31" stroke="#00E5FF" stroke-width="1.8" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div class="podium-info">
+                            <span class="podium-name">Cha Hae-In</span>
+                            <span class="hunter-tier-pill rank-s-pill">S-RANK ELITE</span>
+                            <span class="podium-submeta">Lv. 68 Hunter</span>
+                        </div>
+                        <div class="podium-pedestal pedestal-silver">
+                            <span class="pedestal-number">2ND</span>
+                            <span class="pedestal-xp">9,850 XP</span>
+                        </div>
+                    </div>
+
+                    <!-- Rank 1 (Gold - Elevated Center) -->
+                    <div class="podium-pillar rank-1">
+                        <div class="pillar-crown gold">
+                            <svg width="34" height="34" viewBox="0 0 24 24" fill="#FFD700" stroke="#FFD700" stroke-width="1.5">
+                                <path d="M2 4l3 12h14l3-12-5 6-5-6-5 6-5-6z" />
+                            </svg>
+                            <span class="crown-rank-tag gold-tag">#1 APEX</span>
+                        </div>
+                        <div class="podium-avatar gold-ring">
+                            <svg class="avatar-mannequin-svg" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="gold-grad" x1="26" y1="8" x2="26" y2="48" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#FFD700" stop-opacity="0.35" />
+                                        <stop offset="0.6" stop-color="#7B2FFF" stop-opacity="0.25" />
+                                        <stop offset="1" stop-color="#050510" stop-opacity="0.55" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M11 48C11 39 17 34 26 34C35 34 41 39 41 48V50H11V48Z" fill="url(#gold-grad)" stroke="#FFD700" stroke-width="1.5" stroke-linejoin="round" />
+                                <path d="M23 28V34H29V28" fill="url(#gold-grad)" stroke="#FFD700" stroke-width="1.2" />
+                                <path d="M26 8C20.5 8 18 12.5 18 18.5C18 24 21 27.5 26 28C31 27.5 34 24 34 18.5C34 12.5 31.5 8 26 8Z" fill="url(#gold-grad)" stroke="#FFD700" stroke-width="1.5" stroke-linejoin="round" />
+                                <path d="M21 18H31" stroke="#FFD700" stroke-width="1.8" stroke-linecap="round" />
+                                <path d="M19 41L26 44L33 41" stroke="#FFD700" stroke-width="1" stroke-linecap="round" opacity="0.65" />
+                            </svg>
+                        </div>
+                        <div class="podium-info">
+                            <span class="podium-name gold-name">Sung Jin-Woo</span>
+                            <span class="hunter-tier-pill monarch-pill">MONARCH III</span>
+                            <span class="podium-submeta">Lv. 84 Apex Hunter</span>
+                        </div>
+                        <div class="podium-pedestal pedestal-gold">
+                            <span class="pedestal-number gold-text">1ST</span>
+                            <span class="pedestal-xp gold-xp">14,200 XP</span>
+                        </div>
+                    </div>
+
+                    <!-- Rank 3 (Bronze) -->
+                    <div class="podium-pillar rank-3">
+                        <div class="pillar-crown bronze">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="#CD7F32" stroke="#CD7F32" stroke-width="1.5">
+                                <path d="M2 4l3 12h14l3-12-5 6-5-6-5 6-5-6z" />
+                            </svg>
+                            <span class="crown-rank-tag">#3</span>
+                        </div>
+                        <div class="podium-avatar bronze-ring">
+                            <svg class="avatar-mannequin-svg" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="bronze-grad" x1="26" y1="8" x2="26" y2="48" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#CD7F32" stop-opacity="0.3" />
+                                        <stop offset="1" stop-color="#050510" stop-opacity="0.5" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M11 48C11 39 17 34 26 34C35 34 41 39 41 48V50H11V48Z" fill="url(#bronze-grad)" stroke="#CD7F32" stroke-width="1.5" stroke-linejoin="round" />
+                                <path d="M23 28V34H29V28" fill="url(#bronze-grad)" stroke="#CD7F32" stroke-width="1.2" />
+                                <path d="M26 8C20.5 8 18 12.5 18 18.5C18 24 21 27.5 26 28C31 27.5 34 24 34 18.5C34 12.5 31.5 8 26 8Z" fill="url(#bronze-grad)" stroke="#CD7F32" stroke-width="1.5" stroke-linejoin="round" />
+                                <path d="M21 18H31" stroke="#CD7F32" stroke-width="1.8" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div class="podium-info">
+                            <span class="podium-name">BeruSolo</span>
+                            <span class="hunter-tier-pill rank-s-pill">S-RANK MASTER</span>
+                            <span class="podium-submeta">Lv. 62 Master Hunter</span>
+                        </div>
+                        <div class="podium-pedestal pedestal-bronze">
+                            <span class="pedestal-number">3RD</span>
+                            <span class="pedestal-xp">8,400 XP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dynamic Live Standings List (Top 4, 5 + Candidate Spot) -->
+                <div class="lb-roster-list">
+                    <div class="lb-roster-item">
+                        <span class="roster-rank">#4</span>
+                        <div class="roster-user">
+                            <div class="roster-avatar-circle">KH</div>
+                            <div class="roster-user-info">
+                                <span class="roster-name">K. Hunter</span>
+                                <span class="roster-detail">A-Rank Tracker • Lv. 48</span>
+                            </div>
+                        </div>
+                        <div class="roster-xp">7,920 XP</div>
+                    </div>
+
+                    <div class="lb-roster-item">
+                        <span class="roster-rank">#5</span>
+                        <div class="roster-user">
+                            <div class="roster-avatar-circle">TI</div>
+                            <div class="roster-user-info">
+                                <span class="roster-name">Titan_Iron</span>
+                                <span class="roster-detail">A-Rank Warrior • Lv. 44</span>
+                            </div>
+                        </div>
+                        <div class="roster-xp">6,840 XP</div>
+                    </div>
+
+                    <!-- Interactive Candidate Highlight Row -->
+                    <div class="lb-roster-item candidate-row">
+                        <span class="roster-rank you-tag">YOU</span>
+                        <div class="roster-user">
+                            <div class="roster-avatar-circle candidate-avatar">?</div>
+                            <div class="roster-user-info">
+                                <span class="roster-name text-cyan">Unregistered Candidate</span>
+                                <span class="roster-detail">Complete your first daily quest to rank</span>
+                            </div>
+                        </div>
+                        <a href="https://solo-levelers.web.app" class="roster-claim-btn">
+                            <span>AWAKEN & RANK</span>
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer Action Bar -->
+                <div class="leaderboard-action">
+                    <div class="lb-stat-hint">
+                        <span class="hint-dot"></span>
+                        <span>1,420+ active hunters tracking daily consistency</span>
+                    </div>
+                    <a href="https://solo-levelers.web.app/leaderboard" class="btn-secondary-glow lb-cta-btn">
+                        <span>VIEW FULL GLOBAL LEADERBOARD</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. THE GATE OF AWAKENING (600-FRAME SCROLL ANIMATION FINALE) -->
+    <section id="awakening-section" class="awakening-section">
+        <div class="sticky-viewport">
+            <!-- Hardware Accelerated Canvas -->
+            <canvas id="frame-canvas" class="frame-canvas"></canvas>
+
+            <!-- Floating Awakening Prompt at Start of Animation -->
+            <div id="awakening-prompt" class="awakening-prompt">
+                <span class="pulse-tag">[ GATE OF AWAKENING ]</span>
+                <h3>SCROLL DOWN TO AWAKEN</h3>
+                <div class="scroll-anim-arrow">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+                </div>
+            </div>
+
+            <!-- Transformation Climax End Content -->
+            <div id="end-content" class="end-content">
+                <h1 class="end-title">SOLO LEVELERS</h1>
+                <p class="end-subtitle">YOUR AWAKENING IS COMPLETE. THE SYSTEM AWAITS.</p>
+                <a href="https://solo-levelers.web.app" id="end-button" class="end-button">
+                    <span>ENTER THE SYSTEM</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+
+            <!-- Skip / Direct Access button -->
+            <button id="skip-button" class="skip-button" title="Fast Forward to Portal">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="text-gradient">SOLO LEVELERS</span>
+                <p>Level up your real-world discipline, habits, and focus.</p>
+            </div>
+            <div class="footer-links">
+                <a href="https://solo-levelers.web.app">Launch App</a>
+                <a href="https://solo-levelers.web.app/guide">Hunter Guide</a>
+                <a href="https://solo-levelers.web.app/leaderboard">Rankings</a>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <span>© 2026 Solo Levelers System. All Rights Reserved.</span>
+        </div>
+    </footer>
+
+    <script src="script.js?v=12"></script>
+</body>
+</html>

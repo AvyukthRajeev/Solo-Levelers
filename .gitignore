@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment files & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*service-account*.json
+*firebase-adminsdk*.json
+.firebase/
+
+# Large hero landing video/image frame assets (hundreds of MB)
+hero-landing/frames/
+hero-landing/extracted-video-frames/
+hero-landing/raw-part1-frames/
+hero-landing/raw-part2-frames/
+hero-landing/upscaled-4k-part1/
+hero-landing/upscaled-4k-part2/
+
+__pycache__/
+*.pyc
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
