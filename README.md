@@ -4,9 +4,10 @@
 
 A habit and life tracker built around RPG progression — earn XP for finishing daily quests, level up your Hunter rank, unlock shadows, and compete on a live leaderboard.
 
-**[Live Demo (Beta): solo-levelers.web.app](https://solo-levelers.web.app)**
+**[Live App (Beta): solo-levelers.web.app](https://solo-levelers.web.app)** · **[Hero Landing Page: sololevelers-start.web.app](https://sololevelers-start.web.app)**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo%20(Beta)-solo--levelers.web.app-7B2FFF?style=for-the-badge&logo=firebase&logoColor=white)](https://solo-levelers.web.app)
+[![Live App](https://img.shields.io/badge/Live%20App%20(Beta)-solo--levelers.web.app-7B2FFF?style=for-the-badge&logo=firebase&logoColor=white)](https://solo-levelers.web.app)
+[![Landing Page](https://img.shields.io/badge/Landing%20Page-sololevelers--start.web.app-00E5FF?style=for-the-badge&logo=firebase&logoColor=black)](https://sololevelers-start.web.app)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
